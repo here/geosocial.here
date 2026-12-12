@@ -17,6 +17,6 @@ Other people and agents may be working in this repo at the same time.
 - `docs/` is the site root. It is the single source for two hosts:
   - **GitHub Pages** serves from `main:/docs` at https://here.github.io/geosocial.here/
   - **Cloudflare** serves `docs/` as Worker static assets at https://geosocial.here (see `wrangler.jsonc`, worker `geosocial-here`, custom domain route)
-- Deploy to Cloudflare with `npx wrangler deploy`. This needs `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`. GitHub Pages rebuilds when you push to `main`.
+- Deploy to Cloudflare with `set -a; . ~/.config/cloudflare/cf.env; set +a; npx wrangler deploy`. Use the credentials in that file: the `CLOUDFLARE_API_TOKEN` already set in the shell environment is invalid. GitHub Pages rebuilds when you push to `main`.
 - Do not add `docs/CNAME`. The custom domain is served by Cloudflare, not GitHub Pages.
 - Reference pattern: `../also.here`, which uses the same layout.
