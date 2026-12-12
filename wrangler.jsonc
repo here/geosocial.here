@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "geosocial-here",
+  "compatibility_date": "2026-11-01",
+  // Same files GitHub Pages serves (main:/docs) — single source of truth.
+  "assets": {
+    "directory": "./docs"
+  },
+  "routes": [
+    { "pattern": "geosocial.here", "custom_domain": true }
+  ]
+}
